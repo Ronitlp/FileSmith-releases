@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.10.0",
-  "released": "2026-11-01",
+  "version": "1.11.0",
+  "released": "2026-11-02",
   "min_supported": "1.5.0",
   "notes": [
-    "Remove BG is much sharper: a new AI model keeps fine hair and fur, and edges no longer carry a coloured halo from the old background.",
-    "Every window now fits your screen: editors and Settings scale down on small laptops and high-zoom displays instead of clipping the top or bottom.",
-    "Buttons at the bottom of a window always stay in view, even when the rest scrolls."
+    "Every window now fits your screen perfectly, from a 10-inch laptop to a 4K monitor, with no scrolling: on shorter screens the controls move beside the preview.",
+    "Windows refit by themselves when you drag them to another monitor or change the display zoom, and you can resize them by dragging any edge.",
+    "Settings is split into short tabs: General, Files, Updates, Colors and Wheel."
   ],
-  "notes_url": "https://ronitlp.github.io/FileSmith-releases/changelog.html#v1.10.0",
+  "notes_url": "https://ronitlp.github.io/FileSmith-releases/changelog.html#v1.11.0",
   "installer": {
-    "url": "https://github.com/Ronitlp/FileSmith-releases/releases/download/v1.10.0/FileSmith-Setup-1.10.0.exe",
-    "size": 201664536,
-    "sha256": "532e488c8fabf980c501672846fcf6e663afc1fcc7b801fc822d73aa6d2fd2a1",
+    "url": "https://github.com/Ronitlp/FileSmith-releases/releases/download/v1.11.0/FileSmith-Setup-1.11.0.exe",
+    "size": 201684958,
+    "sha256": "0f078c9f1fb4a72c253b52c5e7bebd14634f76578e9fd1f90b415789360efb2e",
     "signed": false,
     "publisher": "Ronit Chintrate"
   },

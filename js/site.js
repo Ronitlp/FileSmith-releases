@@ -12,11 +12,11 @@
 
   /* ───────── release info: latest.json is the one source of truth ───────── */
   const FALLBACK = {
-    version: "1.10.0",
+    version: "1.11.0",
     installer: {
-      url: "https://github.com/Ronitlp/FileSmith-releases/releases/download/v1.10.0/FileSmith-Setup-1.10.0.exe",
-      size: 201664536,
-      sha256: "532e488c8fabf980c501672846fcf6e663afc1fcc7b801fc822d73aa6d2fd2a1",
+      url: "https://github.com/Ronitlp/FileSmith-releases/releases/download/v1.11.0/FileSmith-Setup-1.11.0.exe",
+      size: 201684958,
+      sha256: "0f078c9f1fb4a72c253b52c5e7bebd14634f76578e9fd1f90b415789360efb2e",
     },
   };
   const mb = (bytes) => `${Math.round(bytes / 1048576)} MB`;
