@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.11.0",
-  "released": "2026-11-02",
+  "version": "1.12.0",
+  "released": "2026-11-06",
   "min_supported": "1.5.0",
   "notes": [
-    "Every window now fits your screen perfectly, from a 10-inch laptop to a 4K monitor, with no scrolling: on shorter screens the controls move beside the preview.",
-    "Windows refit by themselves when you drag them to another monitor or change the display zoom, and you can resize them by dragging any edge.",
-    "Settings is split into short tabs: General, Files, Updates, Colors and Wheel."
+    "Extract now opens password-locked ZIP and 7z files: FileSmith asks for the password and lets you try again if it's wrong.",
+    "New Locked ZIP on the wheel: zip files and folders with a password, locked with AES-256.",
+    "7z archives without a password now extract too."
   ],
-  "notes_url": "https://ronitlp.github.io/FileSmith-releases/changelog.html#v1.11.0",
+  "notes_url": "https://ronitlp.github.io/FileSmith-releases/changelog.html#v1.12.0",
   "installer": {
-    "url": "https://github.com/Ronitlp/FileSmith-releases/releases/download/v1.11.0/FileSmith-Setup-1.11.0.exe",
-    "size": 201684958,
-    "sha256": "0f078c9f1fb4a72c253b52c5e7bebd14634f76578e9fd1f90b415789360efb2e",
+    "url": "https://github.com/Ronitlp/FileSmith-releases/releases/download/v1.12.0/FileSmith-Setup-1.12.0.exe",
+    "size": 204892073,
+    "sha256": "0b0c93d321a54a7c6cc44aca29295e1eb2ebf25041b9747caf2fffa271608f17",
     "signed": false,
     "publisher": "Ronit Chintrate"
   },
