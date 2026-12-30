@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.12.0",
-  "released": "2026-11-06",
+  "version": "1.13.0",
+  "released": "2026-12-31",
   "min_supported": "1.5.0",
   "notes": [
-    "Extract now opens password-locked ZIP and 7z files: FileSmith asks for the password and lets you try again if it's wrong.",
-    "New Locked ZIP on the wheel: zip files and folders with a password, locked with AES-256.",
-    "7z archives without a password now extract too."
+    "Faster jobs, on small laptops too: Remove BG uses your graphics chip when that's quicker, and Windows no longer slows your jobs down by moving them to its battery-saving cores.",
+    "Remove BG's edge clean-up and PNG saving are rewritten in Rust: up to 8 times faster edges, with the same picture.",
+    "Kinder to small laptops: less work while resting, fewer threads, and a lighter wheel on slow PCs."
   ],
-  "notes_url": "https://ronitlp.github.io/FileSmith-releases/changelog.html#v1.12.0",
+  "notes_url": "https://ronitlp.github.io/FileSmith-releases/changelog.html#v1.13.0",
   "installer": {
-    "url": "https://github.com/Ronitlp/FileSmith-releases/releases/download/v1.12.0/FileSmith-Setup-1.12.0.exe",
-    "size": 204892073,
-    "sha256": "0b0c93d321a54a7c6cc44aca29295e1eb2ebf25041b9747caf2fffa271608f17",
+    "url": "https://github.com/Ronitlp/FileSmith-releases/releases/download/v1.13.0/FileSmith-Setup-1.13.0.exe",
+    "size": 213520412,
+    "sha256": "bca75124d58d69a7554edb71d1bcde63006e0730740b113076435424d03cdb5f",
     "signed": false,
     "publisher": "Ronit Chintrate"
   },
